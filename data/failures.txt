@@ -1,4 +1,4 @@
-text: HTTP Error 404: Not Found
-code: HTTP Error 404: Not Found
-vision: HTTP Error 404: Not Found
-text-to-image: HTTP Error 404: Not Found
+text: HTTP Error 429: Too Many Requests
+code: HTTP Error 429: Too Many Requests
+vision: HTTP Error 429: Too Many Requests
+text-to-image: HTTP Error 429: Too Many Requests
